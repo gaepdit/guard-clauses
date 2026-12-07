@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.3.0] - 2026-12-07
+
+- Added support for .NET 11.
+- Removed support for .NET 8 & 9.
+- (.NET 10 is still supported.)
+
 ## [2.2.3] - 2026-10-14
 
 - Update dependencies.
@@ -35,3 +41,4 @@ _Initial release._
 [2.2.1]: https://github.com/gaepdit/guard-clauses/releases/tag/v2.2.1
 [2.2.2]: https://github.com/gaepdit/guard-clauses/releases/tag/v2.2.2
 [2.2.3]: https://github.com/gaepdit/guard-clauses/releases/tag/v2.2.3
+[2.3.0]: https://github.com/gaepdit/guard-clauses/releases/tag/v2.3.0
